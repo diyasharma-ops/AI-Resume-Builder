@@ -264,4 +264,10 @@ html_code = f"""
         </div>
         """
 st.markdown(html_code, unsafe_allow_html=True)
+st.download_button(
+    label="📥 Download Resume",
+    data=html_code,
+    file_name="resume.html",
+    mime="text/html"
+)
 st.info("💡 Protip: To save this resume as a PDF, use the browser print action (Ctrl+P / Cmd+P) and choose 'Save as PDF'.")
